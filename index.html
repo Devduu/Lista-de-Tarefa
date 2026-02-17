@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- CSS EXTERNO -->
+    <link rel="stylesheet" href="./src/css/estilo.css">
+    <!-- CONSUMINDO FRAMEWORK EXTERNO -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <title>Lista de Tarefas</title>
+</head>
+<body>
+    
+    <header>
+        <h1>Listas de Tarefas</h1>
+    </header>
+
+    <main>
+        <p class="task-input" >
+            <label for="task">Tarefas</label>
+            <input type="text" id="task"/>
+        </p>
+        <button id="adicionarTarefa" onclick="adicionarTarefa()">Adicionar Tarefa</button>
+        <button id="salvarTarefa" onclick="salvarTarefa()">Salvar Tarefa</button>
+        <!-- <button id="removerTarefa" onclick="removerTarefa()">Remover Tarefa</button> -->
+    </main>
+
+    <section class="task-list">
+        <ul id="lista"></ul>
+    </section>
+   
+    
+
+    <!-- JS EXTERNO -->
+    <script src="./src/js/script.js"></script>
+</body>
+</html>

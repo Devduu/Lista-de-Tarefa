@@ -1,0 +1,90 @@
+body{
+    background: #f4f4f4;
+    /* display: flex; */
+    text-align: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px 20px;
+    box-sizing: border-box;
+}
+
+header h1{
+    color: blue;
+    margin-bottom: 35px;
+    font-size: 2.5rem;
+}
+.task-input{
+    grid:15px;
+    margin-bottom: 30px;
+    padding: 10px;
+}
+
+label{
+    font-weight: 700;
+    color:blue;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+input[type="text"]{
+    width: 50%;
+    padding: 12px 18px;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    box-shadow:  10px 1px 4px rgba(74, 144,126,0.08);
+}
+
+button{
+    width: 140px;
+    height: 30px;
+    background: blue;
+    color:#fff;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size:0.8rem;
+    transition: backgroun-color 0.3s ease, transform 0.2s ease box-shadow 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+button:hover{
+    background: rgb(98, 134, 195);
+    transform: translateY(-5px);
+    color:#000;
+    box-shadow: 0 8px 20px rgb(114, 236, 247);
+}
+button:active{
+    transform: translateY(0);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+.task-list button{
+    margin-top: 10px;
+    margin-left: 100px;
+}
+
+
+#lista{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background: #f4f4f4;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    box-shadow: 8px 8px 8px #ccc;
+    height: 120px;
+    padding: 15px 20px;
+}
+
+#lista li{
+    background: #fff;
+    padding: 12px 15px;
+    margin-top: 100px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1rem;
+    color:#000;
+}
